@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+ <head><script>window["__codeletBootstrap__"]=JSON.parse('{"A":"A","B":"20260828-03-f1ae66b","C":{"Abril Fatface":"YACgEZbkUVE,0","Alfa Slab One":"YACgEYS9sJU,0","Anton":"YACgEcYqQ-A,0","Archivo":"YAHO2-t-jNE,0","Arial":"YAGyDvJ_4Ts,0","Bebas Neue":"YACgESME5ew,0","Bricolage Grotesque":"YAFyMcdwzpc,0","Canva Sans":"YAFLd8sKbwc,2","Caveat":"YALBs2ploWQ,0","Comic Sans MS":"YAHO2VMiyZo,0","Cormorant Garamond":"YAFdJhX-538,0","Courier New":"YAGzXiGs0_8,0","DM Sans":"YAD1aU3sLnI,0","DM Serif Display":"YAD1aYG82rc,0","Forum":"YACgEcnnqB4,0","Fraunces":"YAEul-FRQw4,0","Georgia":"YAGzXkO0pEM,0","Helvetica Neue":"YAFcf6CtJfI,0","Impact":"YAFcfnjI7Vk,0","Inter":"YAFdJvSyp_k,3","Iowan Old Style":"YAGNIFa8j9o,0","Jacques Francois":"YAHO2a5g66Q,0","JetBrains Mono":"YAFdJksXcAk,0","Libre Baskerville":"YACgEUFdPdA,0","Manrope":"YAHO2b2feC4,0","Merriweather":"YACgEXvHxxs,0","Montserrat":"YADLjI9qxTA,0","Nunito":"YACgEX8C5Gg,0","Oleo Script":"YACgEQQ14jI,0","Phantom Sans":"YAHO2E8Pb88,0","Playfair Display":"YACgEYmuCJE,0","Poppins":"YAFdJjbTu24,1","Press Start 2P":"YAFyGr-8pmQ,0","Quicksand":"YADWjpfPmdk,0","Raleway":"YACgEVg3xZg,0","Segoe UI":"YAHNdRD1Klw,0","Source Sans 3":"YAG4lO1Mj10,0","Spectral":"YAHO2rVUHIM,0","Times New Roman":"YAGzXW3gftg,0","Times":"YAGzXW3gftg,0","Ubuntu":"YACgERDU--Q,0","Work Sans":"YAGXhLOKv44,0","Yellowtail":"YACgEYG4kG4,0","ui-monospace":"YADlN8CFZ8Q,0","ui-sans-serif":"YACkoN-xg4g,0"}}');</script><script src="/_sdk/50d846425a1e5082.telemetry_sdk.js" integrity="sha512-Otbex+ztlVbcEGql0rXGd/3E3ee/hqAntg6DeuUEMG6pIPbXGOSvZbFZVzknAXi1tH/itQ+ijEhOTr2aWj6CXg=="></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreshGrid Supply</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/b3bf9e8ac58e6ad6.data_sdk.js" integrity="sha512-otc1u9NYq9Ms5Jt//7vmhrrqR5CLPr8Jdgs6741gqniClfLMcfmC+jK/cKuQdhLv6G0esJ/FzaMS9tv0T/vj/Q=="></script>
+  <script src="/_sdk/c6bcadf20ce5820f.editing_sdk.js" integrity="sha512-LVukVCTKnKSxy98w+wCVzDAxVXBG2vy32XblXlmJD9CPFnF2/FVc75CFngl41IdXcX3sVHJc9olw64zrPM/FIA=="></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#16251c;--paper:#f6f3ea;--leaf:#236444;--deep:#18372a;--lime:#b9e75b;--coral:#df6049;--amber:#d99725}
+    *{box-sizing:border-box} body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink)}
+    .app-shell{width:100%;min-height:calc(100 * min(var(--vh, 1vh), 1vh));background:radial-gradient(circle at 92% 2%,rgba(185,231,91,.3),transparent 28rem),linear-gradient(140deg,#f6f3ea,#eef2df)}
+    .serif{font-family:Fraunces,serif}.view{display:none}.view.active{display:block;animation:rise .3s ease both}
+    .role-btn.active,.filter-chip.active,.mode-btn.active{background:#236444!important;color:#fff!important;border-color:#236444!important}
+    .product-card{box-shadow:0 12px 28px rgba(20,49,34,.08);transition:.2s ease}.product-card:hover{transform:translateY(-3px);box-shadow:0 18px 35px rgba(20,49,34,.14)}
+    .badge-green{background:#ddf6d1;color:#267041}.badge-yellow{background:#ffedbe;color:#8f5d08}.badge-red{background:#fee0db;color:#ae3e2c}.badge-blue{background:#dcecf9;color:#1e6091}
+    .toast{transform:translateY(140%);opacity:0;transition:.25s ease}.toast.show{transform:translateY(0);opacity:1}
+    .stock-table{width:100%;border-collapse:collapse}.stock-table th{text-align:left;padding:.75rem 1rem;color:#52685b;font-size:.68rem;letter-spacing:.09em;text-transform:uppercase}.stock-table td{padding:.85rem 1rem;border-top:1px solid rgba(22,37,28,.1);font-size:.82rem;vertical-align:middle}
+    @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+  </style>
+  <script src="/_sdk/a6de989e8af05ea5.resizing_sdk.js" type="text/javascript" integrity="sha512-cceAQMIleYr/3eg7o5WzN46w0HpgI1sxi+5kDUb7CmTjHEpgBtINDxtOpnNeUtujjui8NG0OSDgUMl0/E2lT2A=="></script>
+ </head>
+ <body data-template-id="__page-root">
+  <div class="app-shell">
+   <header data-template-id="top-header" class="canva-header border-b border-green-950/10 px-4 py-4 backdrop-blur sm:px-7">
+    <div class="mx-auto flex max-w-7xl flex-col gap-4 xl:flex-row xl:items-center xl:justify-between">
+     <div class="flex flex-wrap items-center gap-3">
+      <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#b9e75b] text-[#18372a]">
+       <i data-lucide="shopping-basket" class="h-5 w-5"></i>
+      </div>
+      <div>
+       <p data-template-id="brand-name" class="canva-text font-bold"></p>
+       <p data-template-id="brand-tagline" class="canva-text text-xs text-green-900/60"></p>
+      </div>
+      <div class="hidden h-8 w-px bg-green-950/15 sm:block"></div>
+      <div class="flex rounded-xl border border-green-950/10 bg-white p-1"><button data-template-id="customer-role-button" class="canva-button role-btn active rounded-lg px-3 py-2 text-xs font-bold" type="button" data-role="customer"></button> <button data-template-id="manager-role-button" class="canva-button role-btn rounded-lg px-3 py-2 text-xs font-bold" type="button" data-role="manager"></button>
+      </div>
+     </div>
+     <nav aria-label="Store selection" class="flex items-center gap-2"><label data-template-id="store-selector-label" class="canva-text sr-only" for="store-select"></label> <i data-lucide="map-pin" class="h-4 w-4 text-green-800"></i> <select id="store-select" class="rounded-xl border border-green-950/10 bg-white px-3 py-2 text-sm font-semibold outline-none focus:ring-2 focus:ring-lime-300"> <option value="downtown">Downtown Branch</option><option value="westside">Westside Market</option><option value="northpark">Northpark Grocers</option><option value="harbourview">Harbourview Market</option> </select>
+     </nav>
+    </div>
+   </header>
+   <main class="mx-auto w-full max-w-7xl px-4 py-6 sm:px-7">
+    <section data-template-id="store-banner" class="canva-banner relative overflow-hidden rounded-3xl p-6 text-white sm:p-8"><img data-template-id="store-banner-image" class="canva-image absolute inset-0 h-full w-full object-cover opacity-25" loading="lazy">
+     <div class="absolute inset-0 bg-gradient-to-r from-[#18372a] via-[#18372a]/90 to-[#18372a]/35"></div>
+     <div class="relative flex flex-col justify-between gap-5 md:flex-row md:items-end">
+      <div>
+       <p data-template-id="banner-eyebrow" class="canva-text text-xs font-bold uppercase tracking-[.16em] text-lime-200"></p>
+       <h1 id="active-store-name" class="serif mt-2 text-3xl font-semibold sm:text-4xl" aria-live="polite"></h1>
+       <p id="active-store-copy" class="mt-2 text-sm text-green-50/80"></p>
+      </div>
+      <div class="rounded-2xl bg-white/15 px-4 py-3 backdrop-blur">
+       <p data-template-id="live-stock-label" class="canva-text text-xs font-bold uppercase tracking-wider text-lime-200"></p>
+       <p id="live-stock-copy" class="mt-1 text-sm font-semibold" aria-live="polite"></p>
+      </div>
+     </div>
+    </section>
+    <section id="customer-view" class="view active mt-7">
+     <div class="mb-5 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+      <div>
+       <h2 data-template-id="customer-heading" class="canva-text font-bold"></h2>
+       <p data-template-id="customer-copy" class="canva-text mt-1 text-sm text-green-950/60"></p>
+      </div>
+      <div class="relative w-full lg:w-96"><label data-template-id="search-label" class="canva-text sr-only" for="product-search"></label><i data-lucide="search" class="pointer-events-none absolute left-3 top-3 h-4 w-4 text-green-900/45"></i> <input id="product-search" data-template-id="product-search-input" class="canva-input w-full rounded-xl border border-green-950/10 bg-white py-2.5 pl-10 pr-4 text-sm outline-none focus:ring-2 focus:ring-lime-300" type="search" autocomplete="off">
+      </div>
+     </div>
+     <div class="mb-6 flex flex-wrap gap-2"><button data-template-id="filter-all" class="canva-button filter-chip active rounded-full border border-green-950/10 bg-white px-3 py-2 text-xs font-bold" type="button" data-filter="All"></button> <button data-template-id="filter-fruitveg" class="canva-button filter-chip rounded-full border border-green-950/10 bg-white px-3 py-2 text-xs font-bold" type="button" data-filter="Fruits &amp; Vegetables"></button> <button data-template-id="filter-dairy" class="canva-button filter-chip rounded-full border border-green-950/10 bg-white px-3 py-2 text-xs font-bold" type="button" data-filter="Dairy Products"></button> <button data-template-id="filter-packaged" class="canva-button filter-chip rounded-full border border-green-950/10 bg-white px-3 py-2 text-xs font-bold" type="button" data-filter="Packaged Goods"></button> <button data-template-id="filter-fresh" class="canva-button filter-chip rounded-full border border-green-950/10 bg-white px-3 py-2 text-xs font-bold" type="button" data-filter="General Fresh &amp; Perishables"></button>
+     </div>
+     <div class="grid gap-6 xl:grid-cols-[1fr_320px]">
+      <div>
+       <p id="product-count" class="mb-4 text-sm font-semibold text-green-900/65" aria-live="polite"></p>
+       <div id="product-grid" class="grid gap-4 sm:grid-cols-2"></div>
+       <div id="empty-products" class="hidden rounded-3xl border border-dashed border-green-950/20 bg-white/60 px-6 py-12 text-center"><i data-lucide="search-x" class="mx-auto h-8 w-8 text-green-800/50"></i>
+        <h3 data-template-id="empty-products-title" class="canva-text mt-4 font-bold"></h3>
+        <p data-template-id="empty-products-copy" class="canva-text mt-2 text-sm text-green-950/60"></p>
+       </div>
+      </div>
+      <aside data-template-id="cart-panel" class="canva-panel h-fit rounded-3xl p-5 shadow-sm">
+       <div class="flex items-center justify-between">
+        <h2 data-template-id="cart-heading" class="canva-text font-bold"></h2><span id="cart-count" class="rounded-full bg-lime-200 px-2.5 py-1 text-xs font-bold text-green-900">0</span>
+       </div>
+       <div id="cart-list" class="mt-4 space-y-3"></div>
+       <div class="mt-5 border-t border-green-950/10 pt-4">
+        <div class="flex justify-between text-sm font-bold">
+         <span data-template-id="subtotal-label" class="canva-text"></span><span id="cart-total">₹0</span>
+        </div>
+        <p data-template-id="fulfilment-label" class="canva-text mt-5 text-xs font-bold uppercase tracking-wider"></p>
+        <div class="mt-2 grid grid-cols-2 gap-2">
+         <button data-template-id="pickup-button" class="canva-button mode-btn rounded-xl border border-green-950/10 bg-white px-3 py-2 text-xs font-bold" type="button" data-mode="Pickup"></button><button data-template-id="delivery-button" class="canva-button mode-btn rounded-xl border border-green-950/10 bg-white px-3 py-2 text-xs font-bold" type="button" data-mode="Delivery"></button>
+        </div><button data-template-id="checkout-button" id="checkout-button" class="canva-button mt-4 w-full rounded-xl px-4 py-3 text-sm font-bold" type="button"></button>
+        <p id="checkout-feedback" class="mt-3 text-center text-xs font-semibold text-green-800" aria-live="polite"></p>
+       </div>
+      </aside>
+     </div>
+    </section>
+    <section id="manager-view" class="view mt-7">
+     <div class="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+      <div>
+       <h2 data-template-id="manager-heading" class="canva-text font-bold"></h2>
+       <p data-template-id="manager-copy" class="canva-text mt-1 text-sm text-green-950/60"></p>
+       <p id="manager-store-context" class="mt-2 text-xs font-bold uppercase tracking-wider text-green-800/70"></p>
+      </div><button data-template-id="add-inventory-button" id="show-add-form" class="canva-button rounded-xl px-4 py-2.5 text-sm font-bold" type="button"></button>
+     </div>
+     <form id="add-inventory-form" data-template-id="add-inventory-panel" class="canva-panel hidden mt-5 rounded-3xl p-5">
+      <div class="flex items-center justify-between gap-4">
+       <div>
+        <h3 data-template-id="add-inventory-heading" class="canva-text font-bold"></h3>
+        <p data-template-id="add-inventory-copy" class="canva-text mt-1 text-xs text-green-950/60"></p>
+       </div><button data-template-id="cancel-inventory-button" id="cancel-add-form" class="canva-button rounded-xl border border-green-950/10 bg-white px-3 py-2 text-xs font-bold" type="button"></button>
+      </div>
+      <div class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+       <div>
+        <label data-template-id="new-category-label" class="canva-text mb-1 block text-xs font-bold" for="new-category"></label><select id="new-category" class="w-full rounded-xl border border-green-950/15 bg-white px-3 py-2 text-sm"><option>Fruits &amp; Vegetables</option><option>Dairy Products</option><option>Packaged Goods</option><option>General Fresh &amp; Perishables</option></select>
+       </div>
+       <div>
+        <label data-template-id="new-product-label" class="canva-text mb-1 block text-xs font-bold" for="new-product"></label><input id="new-product" required class="w-full rounded-xl border border-green-950/15 bg-white px-3 py-2 text-sm">
+       </div>
+       <div>
+        <label data-template-id="new-price-label" class="canva-text mb-1 block text-xs font-bold" for="new-price"></label><input id="new-price" type="number" min="0" value="50" required class="w-full rounded-xl border border-green-950/15 bg-white px-3 py-2 text-sm">
+       </div>
+       <div>
+        <label data-template-id="new-stock-label" class="canva-text mb-1 block text-xs font-bold" for="new-stock"></label><input id="new-stock" type="number" min="0" value="10" required class="w-full rounded-xl border border-green-950/15 bg-white px-3 py-2 text-sm">
+       </div>
+       <div>
+        <label data-template-id="new-min-temp-label" class="canva-text mb-1 block text-xs font-bold" for="new-min-temp"></label><input id="new-min-temp" type="number" value="2" class="w-full rounded-xl border border-green-950/15 bg-white px-3 py-2 text-sm">
+       </div>
+       <div>
+        <label data-template-id="new-max-temp-label" class="canva-text mb-1 block text-xs font-bold" for="new-max-temp"></label><input id="new-max-temp" type="number" value="12" class="w-full rounded-xl border border-green-950/15 bg-white px-3 py-2 text-sm">
+       </div>
+       <div>
+        <label data-template-id="new-temp-label" class="canva-text mb-1 block text-xs font-bold" for="new-temp"></label><input id="new-temp" type="number" value="4" class="w-full rounded-xl border border-green-950/15 bg-white px-3 py-2 text-sm">
+       </div>
+       <div>
+        <label data-template-id="new-expiry-label" class="canva-text mb-1 block text-xs font-bold" for="new-expiry"></label><input id="new-expiry" type="date" required class="w-full rounded-xl border border-green-950/15 bg-white px-3 py-2 text-sm">
+       </div>
+       <div>
+        <label data-template-id="new-batch-label" class="canva-text mb-1 block text-xs font-bold" for="new-batch"></label><input id="new-batch" class="w-full rounded-xl border border-green-950/15 bg-white px-3 py-2 text-sm">
+       </div>
+       <div>
+        <label data-template-id="new-distribution-label" class="canva-text mb-1 block text-xs font-bold" for="new-distribution"></label><select id="new-distribution" class="w-full rounded-xl border border-green-950/15 bg-white px-3 py-2 text-sm"><option value="current">This store only</option><option value="all">All store locations</option></select>
+       </div>
+      </div><button data-template-id="save-inventory-button" class="canva-button mt-5 rounded-xl px-4 py-2.5 text-sm font-bold" type="submit"></button>
+     </form>
+     <div id="manager-stats" class="mt-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-4"></div>
+     <section data-template-id="inventory-section" class="canva-section mt-6 overflow-hidden rounded-3xl shadow-sm">
+      <div class="flex flex-col gap-2 px-5 py-4 sm:flex-row sm:items-end sm:justify-between">
+       <div>
+        <h3 data-template-id="inventory-heading" class="canva-text font-bold"></h3>
+        <p data-template-id="inventory-copy" class="canva-text mt-1 text-xs"></p>
+       </div>
+       <p id="inventory-count" class="text-xs font-bold uppercase tracking-wider text-green-800/70"></p>
+      </div>
+      <div class="overflow-x-auto">
+       <div id="inventory-table"></div>
+      </div>
+     </section>
+     <section data-template-id="orders-section" class="canva-section mt-6 rounded-3xl p-5 shadow-sm">
+      <h3 data-template-id="orders-heading" class="canva-text font-bold"></h3>
+      <p data-template-id="orders-copy" class="canva-text mt-1 text-xs"></p>
+      <div id="orders-list" class="mt-4 space-y-3"></div>
+     </section>
+    </section>
+   </main>
+   <div id="toast" class="toast fixed bottom-5 right-5 z-50 rounded-xl bg-[#18372a] px-4 py-3 text-sm font-bold text-white shadow-xl" aria-live="polite"></div>
+  </div>
+  <template id="product-template">
+   <article data-template-id="product-card" class="canva-card product-card overflow-hidden rounded-3xl">
+    <div class="product-strip h-2"></div>
+    <div class="p-5">
+     <div class="flex items-start justify-between gap-3">
+      <span class="product-category rounded-full bg-green-50 px-2.5 py-1 text-xs font-bold text-green-800"></span><span class="product-stock rounded-full px-2.5 py-1 text-xs font-bold"></span>
+     </div>
+     <h3 class="product-name mt-4 font-bold text-green-950"></h3>
+     <p class="product-meta mt-1 text-xs text-green-950/55"></p>
+     <div class="mt-4 rounded-2xl bg-green-50 p-3">
+      <p class="product-fresh text-xs font-semibold"></p>
+      <p class="product-cold mt-1 text-xs text-green-950/55"></p>
+     </div>
+     <div class="mt-5 flex items-end justify-between gap-3">
+      <div>
+       <p class="product-price text-xl font-bold text-green-950"></p>
+       <p class="product-discount mt-1 text-xs font-bold text-[#ae3e2c]"></p>
+      </div><button data-template-id="add-cart-button" class="canva-button add-cart rounded-xl px-3 py-2 text-xs font-bold" type="button"></button>
+     </div>
+    </div>
+   </article>
+  </template>
+  <script>
+    const STORES={downtown:{name:"Downtown Branch",location:"Central Chennai",open:true},westside:{name:"Westside Market",location:"West Chennai",open:true},northpark:{name:"Northpark Grocers",location:"North Chennai",open:true},harbourview:{name:"Harbourview Market",location:"Harbourfront Chennai",open:true}};
+    const CATALOG=[
+      ["Fruits & Vegetables","Banana"],["Fruits & Vegetables","Orange"],["Fruits & Vegetables","Grapes"],["Fruits & Vegetables","Apple"],["Fruits & Vegetables","Guava"],["Fruits & Vegetables","Kiwi"],["Fruits & Vegetables","Mangoes"],["Fruits & Vegetables","Dragon Fruit"],["Fruits & Vegetables","Sweet Lemon"],["Fruits & Vegetables","Tomato"],["Fruits & Vegetables","Chilli"],["Fruits & Vegetables","Beans"],["Fruits & Vegetables","Brinjal"],["Fruits & Vegetables","Onion"],["Fruits & Vegetables","Potato"],["Fruits & Vegetables","Ginger"],
+      ["Dairy Products","Badam Milk"],["Dairy Products","Ice Cream"],["Dairy Products","Cheese"],["Dairy Products","Butter"],["Dairy Products","Paneer"],["Dairy Products","Milk (Full Cream / Toned)"],["Dairy Products","Curd"],["Dairy Products","Lassi"],["Dairy Products","Milk Powder"],["Dairy Products","Buttermilk"],
+      ["Packaged Goods","Rusk"],["Packaged Goods","Cake"],["Packaged Goods","Chips"],["Packaged Goods","Moong Dal"],["Packaged Goods","Biscuits"],["Packaged Goods","Noodles"],["Packaged Goods","Chocolates"],["Packaged Goods","Cookies"],
+      ["General Fresh & Perishables","Chicken"],["General Fresh & Perishables","Mutton"],["General Fresh & Perishables","Fish"],["General Fresh & Perishables","Eggs"],["General Fresh & Perishables","Mushrooms"],["General Fresh & Perishables","Fresh Cakes"],["General Fresh & Perishables","Fresh Juices"]
+    ];
+    let activeStore="downtown",role="customer",filter="All",search="",mode="",cart=[],records=[],sdkReady=false;
+    const $=id=>document.getElementById(id),money=n=>new Intl.NumberFormat("en-IN",{style:"currency",currency:"INR",maximumFractionDigits:0}).format(n||0),now=()=>new Date().toISOString();
+    function toast(t){$("toast").textContent=t;$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),2500)}
+    function inv(){return records.filter(r=>r.record_type==="inventory"&&r.store_id===activeStore)}
+    function stock(r){return Number(r.stock_level||0)}
+    function expiry(r){return r.expiry_date?Math.ceil((new Date(r.expiry_date)-new Date())/86400000):999}
+    function fresh(r){let d=expiry(r);return d<0?["Expired","badge-red"]:d<=2?["Near expiry","badge-yellow"]:["Fresh / Safe","badge-green"]}
+    function tempOK(r){return Number(r.temperature_c)>=Number(r.temperature_min_c)&&Number(r.temperature_c)<=Number(r.temperature_max_c)}
+    function updateContext(){let s=STORES[activeStore],available=inv().filter(r=>stock(r)>0&&!r.discarded&&expiry(r)>=0).length;$("active-store-name").textContent=s.name;$("active-store-copy").textContent=`${s.location} · Live cold-chain inventory`; $("live-stock-copy").textContent=`${available} stocked items available now`;$("manager-store-context").textContent=`Managing ${s.name} · shared catalog mapped to local batches`}
+    function items(){return inv().filter(r=>!r.discarded&&expiry(r)>=0&&stock(r)>0).filter(r=>(filter==="All"||r.category===filter)&&[r.name,r.category,r.brand,r.batch_lot].join(" ").toLowerCase().includes(search.toLowerCase()))}
+    function renderProducts(){let grid=$("product-grid");grid.replaceChildren();items().forEach(r=>{let n=$("product-template").content.cloneNode(true),c=n.querySelector("article"),st=stock(r)<=10?["Only "+stock(r)+" left","badge-yellow","bg-amber-400"]:["In Stock · "+stock(r),"badge-green","bg-lime-300"],fr=fresh(r),price=Number(r.unit_price||0)*(r.discounted?(1-Number(r.discount_percent||0)/100):1);c.querySelector(".product-strip").classList.add(st[2]);c.querySelector(".product-category").textContent=r.category;c.querySelector(".product-stock").textContent=st[0];c.querySelector(".product-stock").classList.add(st[1]);c.querySelector(".product-name").textContent=r.name;c.querySelector(".product-meta").textContent=`Batch ${r.batch_lot||"—"} · ${stock(r)} ${r.quantity_unit||"units"}`;c.querySelector(".product-fresh").textContent=`${fr[0]} · expires ${new Date(r.expiry_date).toLocaleDateString("en-IN",{day:"numeric",month:"short"})}`;c.querySelector(".product-fresh").classList.add(fr[1]);c.querySelector(".product-cold").textContent=`Cold chain: ${r.temperature_c}°C · ${tempOK(r)?"within safe range":"check required"}`;c.querySelector(".product-price").textContent=money(price);c.querySelector(".product-discount").textContent=r.discounted?`${r.discount_percent}% clearance discount`:"";c.querySelector(".add-cart").addEventListener("click",()=>addCart(r.record_id));grid.appendChild(n)});$("product-count").textContent=`${items().length} safe-to-order items at ${STORES[activeStore].name}`;$("empty-products").classList.toggle("hidden",items().length>0);updateContext();lucide.createIcons()}
+    function addCart(id){let r=inv().find(x=>x.record_id===id),x=cart.find(x=>x.id===id);if(!r||stock(r)<=(x?.qty||0))return toast("That is all the available stock.");x?x.qty++:cart.push({id,qty:1});renderCart()}
+    function renderCart(){let list=$("cart-list");list.replaceChildren();let total=0,count=0;cart.forEach(e=>{let r=inv().find(x=>x.record_id===e.id);if(!r)return;let p=Number(r.unit_price||0)*(r.discounted?(1-r.discount_percent/100):1);total+=p*e.qty;count+=e.qty;let row=document.createElement("div");row.className="flex items-center justify-between rounded-2xl bg-white p-3";row.innerHTML=`<div><b class="text-sm">${r.name}</b><p class="text-xs text-green-900/60">${money(p)} × ${e.qty}</p></div><div class="flex gap-1"><button class="minus rounded-lg bg-green-50 px-2 py-1" type="button">−</button><button class="plus rounded-lg bg-green-50 px-2 py-1" type="button">+</button></div>`;row.querySelector(".minus").onclick=()=>{e.qty--;if(!e.qty)cart=cart.filter(x=>x!==e);renderCart()};row.querySelector(".plus").onclick=()=>addCart(e.id);list.appendChild(row)});if(!cart.length){let p=document.createElement("p");p.className="rounded-2xl bg-white/65 p-4 text-center text-xs text-green-900/60";p.textContent="Your basket is ready for fresh local finds.";list.appendChild(p)}$("cart-count").textContent=count;$("cart-total").textContent=money(total)}
+    function renderManager(){let a=inv(),low=a.filter(r=>stock(r)>0&&stock(r)<=Number(r.stock_threshold||10)).length,breach=a.filter(r=>!tempOK(r)).length,near=a.filter(r=>expiry(r)>=0&&expiry(r)<=2).length,expired=a.filter(r=>expiry(r)<0).length;$("manager-stats").innerHTML=[["Low stock",low,"badge-yellow"],["Temp breaches",breach,"badge-red"],["Near expiry",near,"badge-yellow"],["Expired / dispose",expired,"badge-red"]].map(x=>`<article class="rounded-3xl bg-white p-5 shadow-sm"><p class="text-xs font-bold uppercase tracking-wider text-green-900/55">${x[0]}</p><p class="mt-2 inline-block rounded-xl px-3 py-1 text-3xl font-bold ${x[2]}">${x[1]}</p></article>`).join("");$("inventory-count").textContent=`${a.length} local batches`;$("inventory-table").innerHTML=`<table class="stock-table"><thead><tr><th>Item / batch</th><th>Stock</th><th>Cold chain</th><th>Freshness</th><th>Actions</th></tr></thead><tbody>${a.map(r=>`<tr><td><b>${r.name}</b><br><span class="text-xs text-green-900/50">${r.batch_lot||"No batch"} · ${r.category}</span></td><td><input class="qty w-16 rounded border px-2 py-1" data-id="${r.record_id}" type="number" min="0" value="${stock(r)}"></td><td><input class="temp w-16 rounded border px-2 py-1" data-id="${r.record_id}" type="number" value="${r.temperature_c}">°C<br><span class="${tempOK(r)?"text-green-700":"text-red-600"} text-xs">${r.temperature_min_c}–${r.temperature_max_c}°C</span></td><td><span class="${fresh(r)[1]} rounded-full px-2 py-1 text-xs font-bold">${fresh(r)[0]}</span></td><td><div class="flex flex-wrap gap-1"><button class="save rounded-lg bg-green-800 px-2 py-1 text-xs font-bold text-white" data-id="${r.record_id}" type="button">Save</button><button class="discount rounded-lg bg-amber-100 px-2 py-1 text-xs font-bold text-amber-800" data-id="${r.record_id}" type="button">${r.discounted?"Remove deal":"20% deal"}</button><button class="discard rounded-lg bg-red-100 px-2 py-1 text-xs font-bold text-red-700" data-id="${r.record_id}" type="button">Discard</button></div></td></tr>`).join("")}</tbody></table>`;document.querySelectorAll(".save").forEach(b=>b.onclick=()=>saveBatch(b.dataset.id));document.querySelectorAll(".discount").forEach(b=>b.onclick=()=>toggleDiscount(b.dataset.id));document.querySelectorAll(".discard").forEach(b=>b.onclick=()=>discard(b.dataset.id));renderOrders();updateContext()}
+    async function saveBatch(id){let r=records.find(x=>x.record_id===id),b=document.querySelector(`.save[data-id="${id}"]`);r.stock_level=Number(document.querySelector(`.qty[data-id="${id}"]`).value);r.stock_count=r.stock_level;r.temperature_c=Number(document.querySelector(`.temp[data-id="${id}"]`).value);r.updated_at=now();b.disabled=true;let z=await window.dataSdk.update(r);b.disabled=false;toast(z.isOk?"Inventory monitor updated":"Could not save this batch.")}
+    async function toggleDiscount(id){let r=records.find(x=>x.record_id===id);r.discounted=!r.discounted;r.discount_percent=r.discounted?20:0;r.updated_at=now();let z=await window.dataSdk.update(r);toast(z.isOk?"Clearance setting updated":"Could not update clearance.")}
+    async function discard(id){let r=records.find(x=>x.record_id===id);r.discarded=true;r.stock_level=0;r.stock_count=0;r.updated_at=now();let z=await window.dataSdk.update(r);toast(z.isOk?"Batch marked for disposal":"Could not discard this batch.")}
+    function renderOrders(){let o=records.filter(r=>r.record_type==="order"&&r.store_id===activeStore),list=$("orders-list");list.replaceChildren();if(!o.length){let p=document.createElement("p");p.className="text-sm text-green-900/55";p.textContent="No incoming customer orders for this store.";list.appendChild(p);return}o.forEach(r=>{let d=document.createElement("article");d.className="flex items-center justify-between rounded-2xl border border-green-950/10 bg-white p-4";d.innerHTML=`<div><b>${r.record_id}</b><p class="mt-1 text-xs text-green-900/60">${r.items} items · ${r.mode} · ${money(r.total)}</p></div><span class="rounded-full bg-green-50 px-2 py-1 text-xs font-bold text-green-800">${r.status}</span>`;list.appendChild(d)})}
+    async function checkout(){let f=$("checkout-feedback");if(!cart.length)return f.textContent="Add an item before checkout.";if(!mode)return f.textContent="Select Pickup or Delivery.";if(!sdkReady)return f.textContent="Saved orders are unavailable right now.";$("checkout-button").disabled=true;for(let e of cart){let r=inv().find(x=>x.record_id===e.id);if(!r||stock(r)<e.qty){$("checkout-button").disabled=false;return f.textContent="An item is no longer available."}r.stock_level-=e.qty;r.stock_count=r.stock_level;r.updated_at=now();let z=await window.dataSdk.update(r);if(!z.isOk){$("checkout-button").disabled=false;return f.textContent="Could not reserve local stock."}}let total=cart.reduce((s,e)=>{let r=inv().find(x=>x.record_id===e.id);return s+e.qty*Number(r.unit_price||0)*(r.discounted?(1-r.discount_percent/100):1)},0),order=blank("order","ORD-"+Date.now().toString().slice(-7));order.items=cart.reduce((s,e)=>s+e.qty,0);order.total=total;order.mode=mode;order.status="Pending";let z=await window.dataSdk.create(order);$("checkout-button").disabled=false;if(z.isOk){cart=[];renderCart();f.textContent="Order confirmed and sent to the store team."}else f.textContent="Inventory reserved, but order could not be saved."}
+    function blank(type,id){return{record_type:type,record_id:id,store_id:activeStore,store_name:STORES[activeStore].name,role_scope:"store_manager",category:"",name:"",brand:"",quantity:0,quantity_unit:"units",unit_price:0,expiry_date:"",arrival_date:new Date().toISOString().slice(0,10),freshness_status:"Fresh",origin_source:"",storage_type:"Cold storage",volume_weight:"",fat_type:"",temperature_c:4,temperature_min_c:2,temperature_max_c:12,sku_barcode:"",shelf_life:"",batch_lot:"",net_weight:"",stock_count:0,stock_level:0,stock_threshold:10,supply_status:"Received",discounted:false,discount_percent:0,discarded:false,items:0,total:0,mode:"",status:"",created_at:now(),updated_at:now()}}
+    $("add-inventory-form").addEventListener("submit",async e=>{e.preventDefault();if(!sdkReady)return toast("Saved inventory is unavailable right now.");let b=e.currentTarget.querySelector('[type="submit"]'),targets=$("new-distribution").value==="all"?Object.keys(STORES):[activeStore];b.disabled=true;let results=await Promise.all(targets.map(store=>{let old=activeStore;activeStore=store;let r=blank("inventory","INV-"+Date.now().toString().slice(-7)+"-"+store);activeStore=old;r.category=$("new-category").value;r.name=$("new-product").value.trim();r.unit_price=Number($("new-price").value);r.stock_level=Number($("new-stock").value);r.stock_count=r.stock_level;r.temperature_min_c=Number($("new-min-temp").value);r.temperature_max_c=Number($("new-max-temp").value);r.temperature_c=Number($("new-temp").value);r.expiry_date=$("new-expiry").value;r.batch_lot=$("new-batch").value.trim();return window.dataSdk.create(r)}));b.disabled=false;if(results.every(x=>x.isOk)){$("add-inventory-form").reset();$("add-inventory-form").classList.add("hidden");toast("Inventory batch distributed successfully.");}else toast("Some locations could not receive this batch.")});
+    const handler={onDataChanged(data){records=data;renderProducts();renderCart();if(role==="manager")renderManager()}};
+    async function init(){let z=await window.dataSdk.init(handler);sdkReady=z.isOk;if(!z.isOk)toast("FreshGrid could not connect to saved data.")}
+    document.querySelectorAll("[data-role]").forEach(b=>b.onclick=()=>{role=b.dataset.role;document.querySelectorAll("[data-role]").forEach(x=>x.classList.toggle("active",x===b));$("customer-view").classList.toggle("active",role==="customer");$("manager-view").classList.toggle("active",role==="manager");if(role==="manager")renderManager()});
+    document.querySelectorAll("[data-filter]").forEach(b=>b.onclick=()=>{filter=b.dataset.filter;document.querySelectorAll("[data-filter]").forEach(x=>x.classList.toggle("active",x===b));renderProducts()});
+    $("product-search").oninput=e=>{search=e.target.value.trim();renderProducts()};
+    $("store-select").onchange=e=>{activeStore=e.target.value;cart=[];mode="";document.querySelectorAll(".mode-btn").forEach(x=>x.classList.remove("active"));renderProducts();renderCart();if(role==="manager")renderManager();toast(`Viewing ${STORES[activeStore].name}`)};
+    document.querySelectorAll(".mode-btn").forEach(b=>b.onclick=()=>{mode=b.dataset.mode;document.querySelectorAll(".mode-btn").forEach(x=>x.classList.toggle("active",x===b))});
+    $("checkout-button").onclick=checkout;$("show-add-form").onclick=()=>$("add-inventory-form").classList.remove("hidden");$("cancel-add-form").onclick=()=>$("add-inventory-form").classList.add("hidden");
+    updateContext();renderProducts();renderCart();lucide.createIcons();init();
+  </script>
+ </body>
+</html>
